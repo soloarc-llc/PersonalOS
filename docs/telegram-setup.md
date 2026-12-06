@@ -47,9 +47,9 @@ PersonalOS uses your user ID to make sure it only responds to you (not anyone wh
 
 ```
 Id: 123456789
-First: Krishna
-Last: Teja
-Username: @krishnateja
+First: Alex
+Last: Doe
+Username: @alexdoe
 Language: en
 ```
 
@@ -173,4 +173,4 @@ Telegram syncs across all your devices automatically. Your bot messages appear o
 ## Getting help
 
 - [Discord](https://discord.gg/personalos) — live community chat
-- [GitHub Discussions](https://github.com/krishnatejaganesh/PersonalOS/discussions) — questions and ideas
+- [GitHub Discussions](https://github.com/soloarc-llc/PersonalOS/discussions) — questions and ideas

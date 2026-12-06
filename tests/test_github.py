@@ -25,7 +25,7 @@ def make_pr(number: int = 1, draft: bool = False) -> dict:
         "title": f"PR #{number}",
         "state": "open",
         "html_url": f"https://github.com/{REPO}/pull/{number}",
-        "user": {"login": "krishna"},
+        "user": {"login": "octocat"},
         "draft": draft,
         "created_at": "2026-06-14T00:00:00Z",
         "labels": [],
@@ -38,7 +38,7 @@ def make_issue(number: int = 10) -> dict:
         "title": f"Issue #{number}",
         "state": "open",
         "html_url": f"https://github.com/{REPO}/issues/{number}",
-        "user": {"login": "krishna"},
+        "user": {"login": "octocat"},
         "created_at": "2026-06-14T00:00:00Z",
         "labels": [{"name": "bug"}],
     }
