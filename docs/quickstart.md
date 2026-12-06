@@ -44,7 +44,7 @@ If you've never used SSH before: your VPS provider shows this command in their d
 ## Step 2 — Clone and run setup
 
 ```bash
-git clone https://github.com/krishnatejaganesh/PersonalOS
+git clone https://github.com/soloarc-llc/PersonalOS
 cd personalos
 chmod +x scripts/setup.sh
 ./scripts/setup.sh
@@ -180,6 +180,6 @@ docker compose logs db --tail=50
 
 ## Getting help
 
-- [GitHub Discussions](https://github.com/krishnatejaganesh/PersonalOS/discussions) — questions and ideas
+- [GitHub Discussions](https://github.com/soloarc-llc/PersonalOS/discussions) — questions and ideas
 - [Discord](https://discord.gg/personalos) — live community chat
-- [Issues](https://github.com/krishnatejaganesh/PersonalOS/issues) — bug reports
+- [Issues](https://github.com/soloarc-llc/PersonalOS/issues) — bug reports
